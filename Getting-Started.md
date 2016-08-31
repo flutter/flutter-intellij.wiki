@@ -1,1 +1,1 @@
-TODO!
+## Getting Started with the Flutter Plugin for IntelliJ
