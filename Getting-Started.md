@@ -1,9 +1,15 @@
 ## Getting Started with the Flutter Plugin for IntelliJ
 
+### (Preliminary) Install the Dart Plugin
+
+1. Open Plugin Preferences (**Preferences>Plugins**).
+2. Select **Install Jetbrains plugin...** and choose `Dart` from the Plugins list.
+3. Restart IDEA (or go on to install the Flutter Plugin before restart).
+
 ### Install the Flutter Plugin
 
 1. Open Plugin Preferences (**Preferences>Plugins**).
-2. Select "Install plugin from disk..." and navigate to where `flutter_plugin.zip` is downloaded.
+2. Select **Install plugin from disk...** and navigate to where `flutter_plugin.zip` is downloaded.
 3. Restart IDEA.
 
 ### Configure a Flutter SDK
