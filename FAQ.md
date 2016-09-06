@@ -6,8 +6,11 @@ The Flutter plugin for IntelliJ depends on a Dart SDK to be configured in the Da
 
 ### How do I build the plugin?
 
-TODO
+For details about developing with IntelliJ, see our
+[contributing](https://github.com/flutter/flutter-intellij/blob/master/CONTRIBUTING.md
+)
+instructions.
 
-### How do I deploy the plugin?
-
-TODO
+We use gradle to build the plugin from the command-line (and on our travis bot); see
+[building](https://github.com/flutter/flutter-intellij/blob/master/building.md)
+for details and setup instructions.
