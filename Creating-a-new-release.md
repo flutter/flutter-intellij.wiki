@@ -10,6 +10,6 @@
 - enter a version tag and release title of `x.y.z` (e.g., `0.0.1`)
 - select a binary to add to the release, choose the `flutter-intellij.jar` binary built from IntelliJ
 - go to [docs/alpha/updatePlugins.xml](https://github.com/flutter/flutter-intellij/blob/master/docs/alpha/updatePlugins.xml)
-- edit the file (in the github in-line editor) to reference the new release version
+- edit the file (in the github in-line editor) to reference the new release version (two places in the file to edit)
 
 `- fini -`
