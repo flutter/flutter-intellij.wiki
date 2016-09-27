@@ -18,6 +18,8 @@ _Simple project creation a la flutter create._
 
 ### Create a Flutter Project based on existing source
 
+_Import existing sources._
+
 1. From the Welcome Page, select Create New Project
 2. In the New Project Wizard, select Flutter as your project type (in the left column) and click Next
 3. Change the project's location to point to the root of the source you want to include
