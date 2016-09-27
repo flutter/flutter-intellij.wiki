@@ -15,6 +15,15 @@ _Simple project creation a la flutter create._
 2. In the New Project Wizard, select Flutter as your project type (in the left column) and click Next
 3. Give your project a name (change location if desired) and click Finish
 
+
+### Create a Flutter Project based on existing source
+
+1. From the Welcome Page, select Create New Project
+2. In the New Project Wizard, select Flutter as your project type (in the left column) and click Next
+3. Change the project's location to point to the root of the source you want to include
+3. (Optionally give your project a different name) and click Finish
+
+
 ### Run a (Simple) Flutter Project
 
 _Once a simple project is created, run it!_
