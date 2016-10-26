@@ -9,7 +9,7 @@
 - select `Draft a new release`
 - enter a version tag and release title of `x.y.z` (e.g., `0.0.1`)
 
-## From https://plugins.jetbrains.com:
+## From plugins.jetbrains.com:
 - sign into https://plugins.jetbrains.com
 - select `'upload plugin'`
 - upload the `flutter-intellij.jar` created from the earlier step
