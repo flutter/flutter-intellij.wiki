@@ -14,7 +14,7 @@
 
 ## From plugins.jetbrains.com:
 - sign into https://plugins.jetbrains.com
-- select `'upload plugin'`
+- from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
 - upload the `flutter-intellij.jar` created from the earlier step
 
 # Pushing a patch to an existing release
@@ -30,5 +30,5 @@ When it's necessary to patch a previously released build:
 - commit your verison change and push the new branch up to the repo
 - build a new version of the jar file (from the menu, choose Build > Prepare plugin module for deployment)
 - sign into https://plugins.jetbrains.com
-- select `'upload plugin'`
+- from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
 - upload the `flutter-intellij.jar` created from the earlier step
