@@ -21,13 +21,21 @@
 
 When it's necessary to patch a previously released build:
 
+## Create a branch
+
 - the fix should have already been committed to master
 - look at the [releases page](https://github.com/flutter/flutter-intellij/releases) and get the git commit of the release to patch
 - create a new branch locally from that commit (`git branch release_0.1.4 4324f80`)
 - change to that branch (`git checkout release_0.1.4`)
+
+## Cherry-pick the fix
+
 - cherrypick the specific commit (`git cherry-pick 2d8ac6a`)
 - rev the plugin numbers (append `.1` to the plugin version in `resources/META-INF/plugin.xml`)
-- commit your verison change and push the new branch up to the repo
+- commit your version change and push the new branch up to the repo
+
+## Re-deploy the new Jar
+
 - build a new version of the jar file (from the menu, choose Build > Prepare plugin module for deployment)
 - sign into https://plugins.jetbrains.com
 - from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
