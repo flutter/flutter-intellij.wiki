@@ -1,7 +1,6 @@
 # Creating a new release 
 
 ## From IntelliJ:
-- update the version in `gradle.properties` and `resources/META-INF/plugin.xml`
 - ensure that the changelog in plugin.xml is up-to-date (from the current milestone)
 - commit these changes
 - from the menu, choose Build > Prepare plugin module for deployment
