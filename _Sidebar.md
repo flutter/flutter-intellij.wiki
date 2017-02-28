@@ -4,3 +4,4 @@
   * [Milestones and Planning](https://github.com/flutter/flutter-intellij/wiki/Milestones)
   * [Releasing](https://github.com/flutter/flutter-intellij/wiki/Releasing)
   * [Analysis Server](https://github.com/flutter/flutter-intellij/wiki/Analysis-Server)
+  * [Demo Tips](https://github.com/flutter/flutter-intellij/wiki/Demo-Tips)
