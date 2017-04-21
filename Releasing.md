@@ -9,7 +9,7 @@
 ## From github:
 - go to https://github.com/flutter/flutter-intellij/releases
 - select `Draft a new release`
-- enter a version tag and release title of `x.y.z` (e.g., `0.0.1`)
+- enter a version tag and release title of `x.y.z` (e.g., `12.0`)
 
 ## From plugins.jetbrains.com:
 - sign into https://plugins.jetbrains.com
