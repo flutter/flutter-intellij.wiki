@@ -17,4 +17,4 @@ The inbox tracker should do the following initial triage:
 * Is the issue a `P0` or a `P1`? Assign the relevant label.
   * For P0s, let the team know and find an immediate owner. Fixes for P0s get patched into the current stable release.
   * For P1s, assign an owner and ping them. We'll plan to get fixes for P1s into the next stable release.
-* Assign any relevant topic labels.
+* Assign any relevant `topic-` labels.
