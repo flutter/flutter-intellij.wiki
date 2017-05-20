@@ -2,7 +2,7 @@ This is a general page to help diagnose issues.
 
 ## SDK settings page
 
-You can validate that you have a FLutter SDK configured for your project by going to `Settings > Languages & Frameworks > Flutter` and confirming that there is a setting for the `Flutter SDK path` field.
+You can validate that you have a Flutter SDK configured for your project by going to `Settings > Languages & Frameworks > Flutter` and confirm that there is a setting for the `Flutter SDK path` field.
 
 ## Flutter doctor
 
