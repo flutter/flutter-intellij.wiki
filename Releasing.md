@@ -24,8 +24,8 @@ When it's necessary to patch a previously released build:
 
 - the fix should have already been committed to master
 - look at the [releases page](https://github.com/flutter/flutter-intellij/releases) and get the git commit of the release to patch
-- create a new branch locally from that commit (`git branch release_0.1.4 4324f80`)
-- change to that branch (`git checkout release_0.1.4`)
+- create a new branch locally from that commit (`git branch release_15.0 4324f80`)
+- change to that branch (`git checkout release_15.0`)
 
 ## Cherry-pick the fix
 
