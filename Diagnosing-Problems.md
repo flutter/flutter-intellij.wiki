@@ -8,7 +8,7 @@ You can validate that you have a Flutter SDK configured for your project by goin
 
 Flutter doctor is a great tool to validate settings. You can run it from the command-line via `flutter doctor`, and from IntelliJ via `Tools > Flutter > Flutter Doctor`. Please validate that the results for each look reasonable, don't report issues, and agree with each other in terms of the installed toolchains and paths.
 
-## Issues running
+## Running apps
 
 If you see issues when running apps - apps not coming up or buttons not becoming enabled - you can run in verbose mode. Open the Flutter preferences (`Settings > Languages & Frameworks > Flutter`), and select `'Enable verbose logging'`. The next time you run an app, it will log verbose information to the run console; this may help in diagnosing where the problem is.
 
