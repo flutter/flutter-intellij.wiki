@@ -31,7 +31,7 @@ When it's necessary to patch a previously released build:
 
 - cherrypick the specific commit (`git cherry-pick 2d8ac6a`)
 - rev the plugin numbers (append `.1` to the plugin version in `resources/META-INF/plugin.xml`)
-- commit your version change and push the new branch up to the repo
+- commit your version change and push the new branch up to the repo (if on a fork of the main repo, please make sure to push to the main repo: `git push upstream release_15.0`)
 
 ## Re-deploy the new Jar
 
