@@ -13,8 +13,14 @@
 
 ## From plugins.jetbrains.com:
 - sign into https://plugins.jetbrains.com
+
+### IntelliJ
 - from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
-- upload the `flutter-intellij.jar` created from the earlier step
+- upload the `flutter-intellij.jar` created from the earlier step (note: the `.jar` file)
+
+### Android Studio
+- from https://plugins.jetbrains.com/plugin/10139-flutter, select `'update plugin'`
+- upload the `flutter-intellij.zip` created from the earlier step (note: the `.zip` file)
 
 # Pushing a patch to an existing release
 
