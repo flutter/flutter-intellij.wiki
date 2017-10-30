@@ -3,8 +3,8 @@
 ## From IntelliJ:
 - ensure that the changelog in plugin.xml is up-to-date (from the current milestone)
 - commit these changes
-- from the menu, choose Build > Prepare plugin module for deployment
-- the plugin file created as `flutter-intellij.jar` in the project root
+- in a terminal emulator, cd /project/root; ./build-all.sh
+- the plugin files created as `flutter-intellij.jar` and `flutter-studio.zip` in /project/root/artifacts
 
 ## From github:
 - go to https://github.com/flutter/flutter-intellij/releases
@@ -43,7 +43,9 @@ When it's necessary to patch a previously released build:
 
 ## Re-deploy the new Jar
 
-- build a new version of the jar file (from the menu, choose Build > Prepare plugin module for deployment)
+- build a new version of the jar file (run build-all.sh as described above)
 - sign into https://plugins.jetbrains.com
 - from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
-- upload the `flutter-intellij.jar` created from the earlier step
+- upload the `flutter-intellij.jar` created from the earlier step (note the `.jar` file)
+- from https://plugins.jetbrains.com/plugin/10139-flutter, select `'update plugin'`
+- upload the `flutter-intellij.zip` created from the earlier step (note: the `.zip` file)
