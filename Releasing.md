@@ -22,8 +22,8 @@
 
 ### Android Studio
 __Note:__ `io.flutter.as` has been removed, and will need to be re-created if we decide to distribute this way.
-- from https://plugins.jetbrains.com/plugin/10139-flutter, select `'update plugin'`
-- upload the `flutter-intellij.zip` created from the earlier step (note: the `.zip` file)
+- ~~from https://plugins.jetbrains.com/plugin/10139-flutter, select `'update plugin'`~~
+- ~~upload the `flutter-intellij.zip` created from the earlier step (note: the `.zip` file)~~
 
 # Pushing a patch to an existing release
 
