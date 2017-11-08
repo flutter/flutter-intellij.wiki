@@ -6,7 +6,7 @@
   * run `ant plugin.xml` in a terminal emulator to update **plugin.xml**
 - commit these changes
 - in a terminal emulator, `cd /project/root; ./build-all.sh`
-- the plugin files created as `flutter-intellij.jar` and `flutter-studio.zip` in /project/root/artifacts
+- the plugin is created as `flutter-studio.zip` in /project/root/artifacts
 
 ## From github:
 - go to https://github.com/flutter/flutter-intellij/releases
@@ -15,15 +15,8 @@
 
 ## From plugins.jetbrains.com:
 - sign into https://plugins.jetbrains.com
-
-### IntelliJ
 - from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
-- upload the `flutter-intellij.jar` created from the earlier step (note: the `.jar` file)
-
-### Android Studio
-__Note:__ `io.flutter.as` has been removed, and will need to be re-created if we decide to distribute this way.
-- ~~from https://plugins.jetbrains.com/plugin/10139-flutter, select `'update plugin'`~~
-- ~~upload the `flutter-intellij.zip` created from the earlier step (note: the `.zip` file)~~
+- upload the `flutter-studio.zip` created from the earlier step (note: the `.zip` file)
 
 # Pushing a patch to an existing release
 
