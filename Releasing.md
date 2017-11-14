@@ -43,6 +43,4 @@ When it's necessary to patch a previously released build:
 - build a new version of the jar file (run build-all.sh as described above)
 - sign into https://plugins.jetbrains.com
 - from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
-- upload the `flutter-intellij.jar` created from the earlier step (note the `.jar` file)
-- from https://plugins.jetbrains.com/plugin/10139-flutter, select `'update plugin'`
-- upload the `flutter-intellij.zip` created from the earlier step (note: the `.zip` file)
+- upload the `flutter-studio.zip` created from the earlier step (note: the `.zip` file)
