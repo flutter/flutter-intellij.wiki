@@ -5,18 +5,23 @@
   * edit **plugin.xml.template**: update version number, release notes
   * run `ant plugin.xml` in a terminal emulator to update **plugin.xml**
 - commit these changes
-- in a terminal emulator, `cd /project/root; ./build-all.sh`
-- the plugin is created as `flutter-studio.zip` in /project/root/artifacts
+- create a new branch locally from that commit (`git checkout -B release_<version> SHA`, replacing `<version>` and `SHA` as appropriate)
+- in a terminal emulator, `bin/plugin --release=<version> build`, again replacing `<version` with the current version number
+- the plugin is created as three separate `flutter-studio.zip` products in `/project/root/artifacts/release_<version>` (all three will be uploaded separately)
+  - 3.0
+  - 2017.2
+  - 2017.3
+- push your release branch upstream (`git push -u upstream release_20.0`)
 
 ## From github:
 - go to https://github.com/flutter/flutter-intellij/releases
 - select `Draft a new release`
-- enter a version tag and release title of `x.y.z` (e.g., `12.0`)
+- enter a version tag and release title of `x.y.z` (e.g., `20.0`); be sure and target your release branch (e.g., `release_20.0`)
 
 ## From plugins.jetbrains.com:
 - sign into https://plugins.jetbrains.com
 - from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
-- upload the `flutter-studio.zip` created from the earlier step (note: the `.zip` file)
+- upload the `flutter-studio.zip` files (one for each product) created from the earlier step (note: the `.zip` file)
 
 # Pushing a patch to an existing release
 
