@@ -2,8 +2,7 @@
 
 ## From IntelliJ:
 - ensure that the changelog in `resources/META-INF/plugin.xml` is up-to-date (from the current milestone)
-  * edit **plugin.xml.template**: update version number, release notes
-  * run `ant plugin.xml` in a terminal emulator to update **plugin.xml**
+  * edit **plugin.xml.template**: update release notes
 - commit these changes
 - create a new branch locally from that commit (`git checkout -B release_<version> SHA`, replacing `<version>` and `SHA` as appropriate)
 - in a terminal emulator, `bin/plugin --release=<version> build`, again replacing `<version` with the current version number
