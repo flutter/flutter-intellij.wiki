@@ -1,9 +1,10 @@
 # Creating a new release 
 
 ## From IntelliJ:
-- ensure that the changelog in `resources/META-INF/plugin.xml` is up-to-date (from the current milestone)
-  * edit **plugin.xml.template**: update release notes
-- commit these changes
+- ensure that the changelog in `CHANGELOG.md` is up-to-date (from the current milestone)
+  - edit **CHANGELOG.md**: update release notes
+  - re-generate the plugin.xml files using `bin/plugin generate`
+  - commit these changes
 - create a new branch locally from that commit (`git checkout -B release_<version> SHA`, replacing `<version>` and `SHA` as appropriate)
 - in a terminal emulator, `bin/plugin --release=<version> build`, again replacing `<version>` with the current version number
 - the plugin is created as three separate `flutter-studio.zip` products in `/project/root/artifacts/release_<version>` (all three will be uploaded separately)
