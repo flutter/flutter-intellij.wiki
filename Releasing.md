@@ -9,7 +9,7 @@
 - in a terminal emulator, `bin/plugin --release=<version> build`, again replacing `<version>` with the current version number
 - the plugin is created as three separate `flutter-studio.zip` products in `/project/root/artifacts/release_<version>` (all three will be uploaded separately)
   - 3.0
-  - 2017.3
+  - 3.1
   - 2018.1
 - push your release branch upstream (`git push -u upstream release_20`)
 
