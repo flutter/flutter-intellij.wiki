@@ -2,7 +2,7 @@
 
 ## From IntelliJ:
 - ensure that the changelog in `CHANGELOG.md` is up-to-date (from the current milestone)
-  - edit **CHANGELOG.md**: update release notes
+  - edit `CHANGELOG.md` to update the release notes
   - re-generate the plugin.xml files using `bin/plugin generate`
   - commit these changes
 - create a new branch locally from that commit (`git checkout -B release_<version> SHA`, replacing `<version>` and `SHA` as appropriate)
