@@ -1,6 +1,6 @@
 # Inbox Tracking
  
-The [Inbox Query](https://github.com/flutter/flutter-intellij/issues?q=is%3Aissue+is%3Aopen+no%3Amilestone+no%3Aassignee) contains all the
+The [Inbox Query](https://github.com/flutter/flutter-intellij/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Amilestone+) contains all the
 
 * open issues that
 * have no owner and 
