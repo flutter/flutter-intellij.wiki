@@ -3,7 +3,6 @@
 The [Inbox Query](https://github.com/flutter/flutter-intellij/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Amilestone+) contains all the
 
 * open issues that
-* have no owner and 
 * have no milestone assignment.
  
 The inbox tracker should do the following initial triage:
