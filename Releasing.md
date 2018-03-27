@@ -13,13 +13,6 @@
   - 2018.1
 - push your release branch upstream (`git push -u upstream release_20`)
 
-## From github:
-- go to https://github.com/flutter/flutter-intellij/releases
-- select `Draft a new release`
-  - enter a version tag and release title of `x.y.z` (e.g., `20.0`) 
-  - update release description (from plugin.xml) 
-  - N.B. be sure and target your release branch (e.g., `release_20.0`)
-
 ## From plugins.jetbrains.com:
 - sign into https://plugins.jetbrains.com
 - from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
