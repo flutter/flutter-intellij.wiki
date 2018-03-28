@@ -1,4 +1,4 @@
-## Using Flutter Outline's live preview feature
+## Using the Flutter Outline's live preview feature
 
 The live preview feature is under active development, and is disabled by default.
 You can enable it from the Flutter preferences page in IntelliJ or Android Studio.
