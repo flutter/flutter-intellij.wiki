@@ -1,6 +1,6 @@
-# Inbox Tracking
+## Inbox Tracking
  
-The [Inbox Query](https://github.com/flutter/flutter-intellij/issues?utf8=%E2%9C%93&q=is%3Aissue+is%3Aopen+no%3Amilestone+) contains all the
+The [Inbox Query](https://github.com/flutter/flutter-intellij/issues?utf8=✓&q=is%3Aissue+is%3Aopen+no%3Amilestone) contains all the
 
 * open issues that
 * have no milestone assignment.
@@ -18,3 +18,12 @@ The inbox tracker should do the following initial triage:
   * For P1s, assign an owner and ping them. We'll plan to get fixes for P1s into the next stable release.
 * Assign any relevant `topic-` labels, and
 * Edit the issue's title to best represent our new understanding of the issue; this will save time for every other person who needs to skim the issue titles in the future
+
+## flutter/flutter issues
+
+For issues that clearly belong in the flutter/flutter repo, please do very initial triaging (for example, report 'flutter doctor -v' output with your bug), remove any of our github labels, and move the issue to the flutter/flutter repo with the github issue mover (https://github-issue-mover.appspot.com/).
+
+We don't have a process for monitoring or triaging IDE issue in the flutter/flutter repo, but likely should. Some candidate github searches:
+
+- https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3A%22dev%3A+ide+-+jetbrains%22
+- https://github.com/flutter/flutter/labels/dev%3A%20ide%20-%20vscode
