@@ -11,7 +11,7 @@
   - 3.0
   - 3.1
   - 2018.1
-- push your release branch upstream (`git push -u upstream release_20`)
+- push your release branch upstream (`git push -u upstream release_21`)
 
 ## From plugins.jetbrains.com:
 - sign into https://plugins.jetbrains.com
@@ -34,7 +34,7 @@ When it's necessary to patch a previously released build:
 - ensure that the changelog in `resources/META-INF/plugin.xml` is up-to-date (from the current milestone)
   * edit **plugin.xml.template**: update release notes
 - commit these changes
-- push your release branch upstream (`git push -u upstream release_20`)
+- push your release branch upstream (`git push -u upstream release_21`)
 
 ## Re-deploy the new Jar
 
