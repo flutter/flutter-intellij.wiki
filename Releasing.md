@@ -7,7 +7,7 @@
   - commit these changes
 - create a new branch locally from that commit (`git checkout -B release_<version> SHA`, replacing `<version>` and `SHA` as appropriate)
 - in a terminal emulator, `bin/plugin --release=<version> build`, again replacing `<version>` with the current version number
-- the plugin is created as three separate `flutter-studio.zip` products in `/project/root/artifacts/release_<version>` (all three will be uploaded separately)
+- the plugin is created as three separate `flutter-studio.zip` products in `/project/root/releases/release_<version>` (all three will be uploaded separately)
   - 3.0
   - 3.1
   - 2018.1
@@ -39,7 +39,7 @@ When it's necessary to patch a previously released build:
 ## Re-deploy the new Jar
 
 - in a terminal emulator, `bin/plugin --release=<version> build`, again replacing `<version>` with the current version number
-- the plugin is created as three separate `flutter-studio.zip` products in `/project/root/artifacts/release_<version>` (all three will be uploaded separately)
+- the plugin is created as three separate `flutter-studio.zip` products in `/project/root/releases/release_<version>` (all three will be uploaded separately)
   - 3.0
   - 3.1
   - 2018.1
