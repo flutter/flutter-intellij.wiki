@@ -33,6 +33,7 @@ When it's necessary to patch a previously released build:
 - cherrypick the specific commit (`git cherry-pick 2d8ac6a`)
 - ensure that the changelog in `resources/META-INF/plugin.xml` is up-to-date (from the current milestone)
   * edit **plugin.xml.template**: update release notes
+  * again, to re-generate the plugin.xml files use `bin/plugin generate`
 - commit these changes
 - push your release branch upstream (`git push -u upstream release_21`)
 
