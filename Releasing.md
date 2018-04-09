@@ -25,6 +25,7 @@ When it's necessary to patch a previously released build:
 ## Create a branch
 
 - the fix should have already been committed to master
+- `git pull` to get the latest branch information
 - change to the branch for that release (`git checkout release_21`)
 
 ## Cherry-pick the fix
