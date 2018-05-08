@@ -22,7 +22,7 @@
 
 When it's necessary to patch a previously released build:
 
-## Create a branch
+## Change to the release branch
 
 - the fix should have already been committed to master
 - `git pull` to get the latest branch information
