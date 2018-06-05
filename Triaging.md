@@ -19,6 +19,10 @@ The inbox tracker should do the following initial triage:
 * Assign any relevant `topic-` labels, and
 * Edit the issue's title to best represent our new understanding of the issue; this will save time for every other person who needs to skim the issue titles in the future
 
+## PR Bots
+- if an issue with the `waiting for customer response` label is not responded to in 14 days, it's automatically closed with an appropriate message
+- to move an issue to another repo, add the comment: `/move to flutter`
+
 ## flutter/flutter issues
 
 For issues that clearly belong in the flutter/flutter repo, please do very initial triaging (for example, report 'flutter doctor -v' output with your bug), remove any of our github labels, and move the issue to the flutter/flutter repo by adding the comment to the issue: `/move to flutter`.
@@ -27,3 +31,5 @@ We don't have a process for monitoring or triaging IDE issue in the flutter/flut
 
 - https://github.com/flutter/flutter/issues?q=is%3Aissue+is%3Aopen+label%3A%22dev%3A+ide+-+jetbrains%22
 - https://github.com/flutter/flutter/labels/dev%3A%20ide%20-%20vscode
+
+To move flutter/flutter issues to the flutter-intellij repo, add a comment to the issue: `/move to ide`.
