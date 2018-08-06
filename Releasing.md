@@ -31,8 +31,8 @@ When it's necessary to patch a previously released build:
 
 - cherrypick the specific commit (`git cherry-pick 2d8ac6a`)
 - ensure that the changelog in `resources/META-INF/plugin.xml` is up-to-date (from the current milestone)
-  * edit **plugin.xml.template**: update release notes
-  * again, to re-generate the plugin.xml files use `bin/plugin generate`
+  - edit `CHANGELOG.md` to update the release notes
+  - again, to re-generate the plugin.xml files use `bin/plugin generate`
 - commit these changes
 - push your release branch upstream (`git push -u upstream release_21`)
 
@@ -42,6 +42,7 @@ When it's necessary to patch a previously released build:
 - the plugin is created as three separate `flutter-studio.zip` products in `/project/root/releases/release_<version>` (all three will be uploaded separately)
   - 2017.3
   - 2018.1
+  - 2018.2
 - sign into https://plugins.jetbrains.com
 - from https://plugins.jetbrains.com/plugin/9212?pr=idea, select `'update plugin'`
 - upload the `flutter-studio.zip` created from the earlier step (note: the `.zip` file)
