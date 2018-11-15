@@ -7,4 +7,4 @@
   * [Releasing](https://github.com/flutter/flutter-intellij/wiki/Releasing)
   * [Triaging](https://github.com/flutter/flutter-intellij/wiki/Triaging)
   * [Using live preview](https://github.com/flutter/flutter-intellij/wiki/Using-live-preview)
-  * [Mac menu bar bug](https://github.com/flutter/flutter-intellij/wiki/Mac-Menu-Problem)
+  * [Mac menu bar bug](https://github.com/flutter/flutter-intellij/wiki/Mac-Menu-Bar-Problem)
