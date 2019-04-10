@@ -16,6 +16,9 @@ The inbox tracker should do the following initial triage:
 * Is the issue a `P0` or a `P1`? Assign the relevant label.
   * For P0s, let the team know and find an immediate owner. Fixes for P0s get patched into the current stable release.
   * For P1s, assign an owner and ping them. We'll plan to get fixes for P1s into the next stable release.
+* For very high priority issues, assign to the current or upcoming milestones; these are ones you know people plan to work on imminently
+* For things that have a high likelihood of being triaged them into the next milestone during planning, assign to the 'On Deck' milestone
+* For things we're not willing to close, assign to the 'Backlog' milestone
 * Assign any relevant `topic-` labels, and
 * Edit the issue's title to best represent our new understanding of the issue; this will save time for every other person who needs to skim the issue titles in the future
 
