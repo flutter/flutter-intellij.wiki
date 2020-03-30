@@ -10,3 +10,4 @@
   * [Mac menu bar bug](https://github.com/flutter/flutter-intellij/wiki/Mac-Menu-Bar-Problem)
   * [Gradle daemon error](https://github.com/flutter/flutter-intellij/wiki/Gradle-daemon-error)
   * [Profiling IntelliJ Perf Issues](https://github.com/flutter/flutter-intellij/wiki/Profiling-IntelliJ-Perf-Issues)
+  * [Dev Channel](https://github.com/flutter/flutter-intellij/wiki/Dev-Channel)
