@@ -1,5 +1,7 @@
 We have an early-access version of the plugin, called the dev channel. This version will be updated weekly, containing all changes made in the previous week. To use it you need to configure IntelliJ or Android Studio to look for plugins on the dev channel repository.
 
+NOTE: If you already have the Flutter plugin installed, please uninstall it before proceeding. Once you have the plugin installed from one channel it will not be available on other channels.
+
 Open the Plugins preference page (Mac) or settings page (Windows, Linux). Click the gear at the top-right and select _Manage Plugin Repositories_.
 
 
