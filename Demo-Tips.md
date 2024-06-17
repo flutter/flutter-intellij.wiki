@@ -1,5 +1,1 @@
-## Demo Tips and Tricks
-
-_(A place for demo-giving tips and tricks.)_
-
-Consider using Nikolay Chashnikov's excellent [Presentation Assistant](https://plugins.jetbrains.com/idea/plugin/7345-presentation-assistant).
+This page has migrated to https://github.com/flutter/flutter-intellij/blob/master/docs/Demo-Tips.md
